@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Productivity App</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            font-family:'Poppins',sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray-50">
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="bg-white shadow-md sticky top-0 z-50">
+
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+<h1 class="text-3xl font-bold text-blue-600">
+TaskFlow
+</h1>
+
+<ul class="hidden md:flex space-x-8 text-gray-700 font-medium">
+
+<li><a href="#home" class="hover:text-blue-600">Home</a></li>
+
+<li><a href="#features" class="hover:text-blue-600">Features</a></li>
+
+<li><a href="#benefits" class="hover:text-blue-600">Benefits</a></li>
+
+<li><a href="#reviews" class="hover:text-blue-600">Reviews</a></li>
+
+<li><a href="#pricing" class="hover:text-blue-600">Pricing</a></li>
+
+<li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+
+</ul>
+
+<button class="md:hidden text-3xl">
+☰
+</button>
+
+</div>
+
+</nav>
+
+<!-- ================= FEATURES ================= -->
+
+<section id="features" class="bg-white py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-gray-800">
+Powerful Features
+</h2>
+
+<p class="text-center text-gray-500 mt-4 mb-12">
+Everything you need to stay productive every day.
+</p>
+
+<div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-5xl">⚡</div>
+<h3 class="text-xl font-semibold mt-5">Fast Performance</h3>
+<p class="text-gray-600 mt-3">
+Experience lightning-fast task management with real-time updates.
+</p>
+</div>
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-5xl">☁️</div>
+<h3 class="text-xl font-semibold mt-5">Cloud Sync</h3>
+<p class="text-gray-600 mt-3">
+Access your tasks from anywhere with secure cloud storage.
+</p>
+</div>
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-5xl">🔒</div>
+<h3 class="text-xl font-semibold mt-5">Secure</h3>
+<p class="text-gray-600 mt-3">
+Your data is protected with enterprise-level security.
+</p>
+</div>
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-5xl">📊</div>
+<h3 class="text-xl font-semibold mt-5">Analytics</h3>
+<p class="text-gray-600 mt-3">
+Track your productivity and improve your daily workflow.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= TESTIMONIALS ================= -->
+
+<section id="reviews" class="py-20 bg-white">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-gray-800">
+What Our Users Say
+</h2>
+
+<p class="text-center text-gray-500 mt-4 mb-12">
+Thousands of users trust TaskFlow every day.
+</p>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-yellow-400 text-2xl">★★★★★</div>
+<p class="mt-4 text-gray-600">
+"TaskFlow completely changed how I organize my assignments. It's simple, clean, and very effective."
+</p>
+<h4 class="mt-6 font-bold text-blue-600">Anjali S.</h4>
+<p class="text-gray-500 text-sm">College Student</p>
+</div>
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-yellow-400 text-2xl">★★★★★</div>
+<p class="mt-4 text-gray-600">
+"I manage multiple client projects easily now. Highly recommended for freelancers!"
+</p>
+<h4 class="mt-6 font-bold text-blue-600">Rahul M.</h4>
+<p class="text-gray-500 text-sm">Freelancer</p>
+</div>
+
+<div class="bg-gray-50 p-8 rounded-2xl shadow hover:shadow-xl transition">
+<div class="text-yellow-400 text-2xl">★★★★★</div>
+<p class="mt-4 text-gray-600">
+"The reminders and cloud sync make this my favorite productivity app."
+</p>
+<h4 class="mt-6 font-bold text-blue-600">Neha P.</h4>
+<p class="text-gray-500 text-sm">Software Engineer</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PRICING ================= -->
+
+<section id="pricing" class="py-20 bg-blue-600 text-white">
+
+<div class="max-w-4xl mx-auto px-6 text-center">
+
+<h2 class="text-4xl font-bold">
+Simple & Affordable Pricing
+</h2>
+
+<p class="mt-4 text-blue-100">
+Choose a plan that fits your productivity needs.
+</p>
+
+<div class="bg-white text-gray-800 rounded-3xl shadow-xl p-10 mt-12 max-w-md mx-auto">
+
+<h3 class="text-3xl font-bold">
+Premium Plan
+</h3>
+
+<p class="text-5xl font-bold text-blue-600 mt-6">
+₹499
+<span class="text-lg text-gray-500">/month</span>
+</p>
+
+<ul class="mt-8 space-y-4 text-left">
+
+<li>✔ Unlimited Tasks</li>
+
+<li>✔ Cloud Backup</li>
+
+<li>✔ Smart Notifications</li>
+
+<li>✔ 24/7 Support</li>
+
+<li>✔ Productivity Analytics</li>
+
+</ul>
+
+<button class="mt-10 bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold w-full">
+Start Free Trial
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact" class="bg-gray-900 text-gray-300 py-12">
+
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+<div>
+
+<h2 class="text-3xl font-bold text-white">
+TaskFlow
+</h2>
+
+<p class="mt-4">
+Your smart productivity partner for work, study, and life.
+</p>
+
+</div>
+
+<div>
+
+<h3 class="text-xl font-semibold text-white mb-4">
+Contact
+</h3>
+
+<p>Email: support@taskflow.com</p>
+
+<p class="mt-2">Phone: +91 98765 43210</p>
+
+<p class="mt-2">Kochi, Kerala</p>
+
+</div>
+
+<div>
+
+<h3 class="text-xl font-semibold text-white mb-4">
+Follow Us
+</h3>
+
+<p>Facebook</p>
+
+<p class="mt-2">Instagram</p>
+
+<p class="mt-2">LinkedIn</p>
+
+<p class="mt-2">Twitter</p>
+
+</div>
+
+</div>
+
+<div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500">
+
+© 2026 TaskFlow. All Rights Reserved.
+
+</div>
+
+</footer>
+
+</body>
+</html>
+
+<section id="benefits" class="py-20 bg-gradient-to-r from-blue-50 to-indigo-100">
+
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+
+<img
+src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+class="rounded-2xl shadow-xl w-full"
+alt="Benefits">
+
+</div>
+
+<div>
+
+<h2 class="text-4xl font-bold text-gray-800">
+Why Choose TaskFlow?
+</h2>
+
+<p class="text-gray-600 mt-6">
+TaskFlow is designed to simplify your daily work and help you focus on what matters most.
+Whether you're a student, freelancer, or professional, TaskFlow keeps you organized and productive.
+</p>
+
+<div class="mt-8 space-y-5">
+
+<div class="flex items-center">
+<span class="text-3xl mr-4">✅</span>
+<p>Easy-to-use and beginner-friendly interface</p>
+</div>
+
+<div class="flex items-center">
+<span class="text-3xl mr-4">✅</span>
+<p>Boost productivity with smart reminders</p>
+</div>
+
+<div class="flex items-center">
+<span class="text-3xl mr-4">✅</span>
+<p>Works seamlessly across all devices</p>
+</div>
+
+<div class="flex items-center">
+<span class="text-3xl mr-4">✅</span>
+<p>Affordable plans for everyone</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="home" class="max-w-7xl mx-auto px-6 py-20">
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+
+<h2 class="text-5xl font-bold leading-tight text-gray-800">
+
+Organize Your Work
+<br>
+
+<span class="text-blue-600">
+Smarter Than Ever
+</span>
+
+</h2>
+
+<p class="mt-6 text-gray-600 text-lg">
+
+TaskFlow helps students, freelancers, and professionals
+manage tasks, boost productivity, and stay organized
+with a clean and simple interface.
+
+</p>
+
+<div class="mt-8 flex gap-4">
+
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold">
+
+Get Started
+
+</button>
+
+<button class="border border-blue-600 text-blue-600 px-8 py-3 rounded-lg hover:bg-blue-50">
+
+Learn More
+
+</button>
+
+</div>
+
+</div>
+
+<div>
+
+<img
+src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900"
+alt="Product"
+
+class="rounded-2xl shadow-xl w-full">
+
+</div>
+
+</div>
+
+</section>
